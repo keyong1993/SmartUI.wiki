@@ -15,7 +15,7 @@
   3. Button样式
     ![image](https://user-images.githubusercontent.com/29591512/110083013-1ccc9480-7dc9-11eb-8c7d-336ce639d711.png)
     使用方式:如果按钮需要显示图标则需加入附加属性assist:ButtonAssist.Icon="Search"
-   ```` cssharp
+   ```` csharp
             <UniformGrid Columns="7" Rows="6">
                 <Label Content="默认样式"/>
                 <Button Content="默认按钮"/>
